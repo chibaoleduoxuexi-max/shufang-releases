@@ -1,0 +1,7 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://raw.githubusercontent.com/chibaoleduoxuexi-max/shufang-releases/main/shufang-1.2.apk",
+  "sha256": "4dd77837718789eba1b900fcb5299294f7ef3394c5bf1be62a97b3b22892a062",
+  "notes": "· 阅读页加上时间、电量、章节名（仿微信读书）\n· 适配挖孔屏"
+}
