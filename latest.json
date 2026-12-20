@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://raw.githubusercontent.com/chibaoleduoxuexi-max/shufang-releases/main/shufang-1.5.apk",
-  "sha256": "d3fa80e29c080a0264dd3d9039b8d37672f061a53200bc4c65df993860bd1676",
-  "notes": "· 新图标\n· 修复长按书后点隐藏/删除没反应\n· 书架多选：批量隐藏、移回、删除\n· 长按「书房」1.5 秒进隐藏书架\n· 排版：按书自带样式对齐（落款右对齐），标点不再被压窄，去掉多余空格\n· 页眉书名+时间电量，页脚章节+进度"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://raw.githubusercontent.com/chibaoleduoxuexi-max/shufang-releases/main/shufang-1.6.apk",
+  "sha256": "237c435f6b7e63d10586e40a9b233fa9cf9cd7f0ade23b772f04948867bee2b1",
+  "notes": "· 新增批注：书内「批注」菜单导入批注包（文件或剪贴板粘贴）\n· 正文虚线+小红点，点开看批注；回目下「总评」按钮\n· 批注页列出全书批注，点一条跳到原文\n· 可叠加多个批注包、开关、删除；隐藏书的批注加密保存\n· 更新加了国内备用线路：GitHub 连不上时自动改走镜像，不开梯子也能更新"
 }
