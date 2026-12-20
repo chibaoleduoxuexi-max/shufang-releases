@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://raw.githubusercontent.com/chibaoleduoxuexi-max/shufang-releases/main/shufang-1.3.apk",
-  "sha256": "eb5d72570219019c50eab58f91b8ca8cf1ac49dcca1816922adddbc8179bfb80",
-  "notes": "· 仿真翻页重做：曲面卷页、背面透字、高光与随卷曲变化的阴影，点击翻页同样卷曲\n· 开合书动画：从书架封面处放大翻开，返回时合上落回原位\n· 阅读菜单重设计：纸色半透明圆角浮层、线性图标、进度滑条（拖动预览章节）、上一章/下一章、夜间快捷键\n· 书架更精致：木纹层次、隔板厚度与投影、封面书页厚度与光泽、铜质标题牌和按钮、空书架插画\n· 中文排版：严格避头尾、行首标点挤压、中西文间距、轻段距\n· 打开快时不再闪“正在打开”"
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://raw.githubusercontent.com/chibaoleduoxuexi-max/shufang-releases/main/shufang-1.4.apk",
+  "sha256": "20fd9a620b613b0eeeaad2dd7bbae10b92269b3114b470e7fbdd3328b5af00b0",
+  "notes": "· 翻页优化：恢复上一版稳定的卷页，加强阴影与手感\n· 修复长按「书房」进不了隐藏书架\n· 书架简约化：浅色原木书架，去掉铜牌铜钉"
 }
