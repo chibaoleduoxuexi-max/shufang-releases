@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://raw.githubusercontent.com/chibaoleduoxuexi-max/shufang-releases/main/shufang-1.4.apk",
-  "sha256": "20fd9a620b613b0eeeaad2dd7bbae10b92269b3114b470e7fbdd3328b5af00b0",
-  "notes": "· 翻页优化：恢复上一版稳定的卷页，加强阴影与手感\n· 修复长按「书房」进不了隐藏书架\n· 书架简约化：浅色原木书架，去掉铜牌铜钉"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://raw.githubusercontent.com/chibaoleduoxuexi-max/shufang-releases/main/shufang-1.5.apk",
+  "sha256": "d3fa80e29c080a0264dd3d9039b8d37672f061a53200bc4c65df993860bd1676",
+  "notes": "· 新图标\n· 修复长按书后点隐藏/删除没反应\n· 书架多选：批量隐藏、移回、删除\n· 长按「书房」1.5 秒进隐藏书架\n· 排版：按书自带样式对齐（落款右对齐），标点不再被压窄，去掉多余空格\n· 页眉书名+时间电量，页脚章节+进度"
 }
