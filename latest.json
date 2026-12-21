@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://raw.githubusercontent.com/chibaoleduoxuexi-max/shufang-releases/main/shufang-1.6.apk",
-  "sha256": "237c435f6b7e63d10586e40a9b233fa9cf9cd7f0ade23b772f04948867bee2b1",
-  "notes": "· 新增批注：书内「批注」菜单导入批注包（文件或剪贴板粘贴）\n· 正文虚线+小红点，点开看批注；回目下「总评」按钮\n· 批注页列出全书批注，点一条跳到原文\n· 可叠加多个批注包、开关、删除；隐藏书的批注加密保存\n· 更新加了国内备用线路：GitHub 连不上时自动改走镜像，不开梯子也能更新"
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://raw.githubusercontent.com/chibaoleduoxuexi-max/shufang-releases/main/shufang-1.7.apk",
+  "sha256": "4c61c18aa35819d7bae49c128793b48b7b876aa46b645f8d51bba8ccd456f6e1",
+  "notes": "· 修复：在隐私书架里导入批注或导入书，选完文件后跳回外层书架、导入失败\n· 安全照旧：普通切后台立即上锁；选文件超过 2 分钟回来仍要输密码"
 }
