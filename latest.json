@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://raw.githubusercontent.com/chibaoleduoxuexi-max/shufang-releases/main/shufang-1.7.apk",
-  "sha256": "4c61c18aa35819d7bae49c128793b48b7b876aa46b645f8d51bba8ccd456f6e1",
-  "notes": "· 修复：在隐私书架里导入批注或导入书，选完文件后跳回外层书架、导入失败\n· 安全照旧：普通切后台立即上锁；选文件超过 2 分钟回来仍要输密码"
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://raw.githubusercontent.com/chibaoleduoxuexi-max/shufang-releases/main/shufang-1.8.apk",
+  "sha256": "af1fb9cb06cd77234eadf2d061f1d75d79642009f044f9b20f8da2d472c53380",
+  "notes": "· 仿真翻页更跟手：按住的那个点始终粘在手指下，从页中间拖也自然\n· 点批注句子的虚线文字就能看批注（红点照样能点）\n· 每条批注可显示不同的署名\n· 长按顶部标题 0.8 秒进入隐私书架（原来 1.5 秒）\n· 新增批注加密同步：导入一次钥匙文件即可自动收到新批注"
 }
