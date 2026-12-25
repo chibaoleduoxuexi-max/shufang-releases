@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
-  "apkUrl": "https://raw.githubusercontent.com/chibaoleduoxuexi-max/shufang-releases/main/shufang-2.1.apk",
-  "sha256": "d2ecbdf2039002424a3e42184ab6ab30fbfea1a21b7c8c1567f0780d5ec91229",
-  "notes": "· 平板书架按屏幕重排，横竖屏都整齐\n· 批注钥匙和批注包从哪里导入都能认，不会变成假书\n· 面对面同步：同名、章节数相同的书也能同步进度\n· 设置里可以改隐私书架密码；输密码只显示一个点，不暴露位数\n· 翻页默认回到稳妥的经典折页，仿真卷曲可在设置里开启"
+  "versionCode": 13,
+  "versionName": "2.2",
+  "apkUrl": "https://raw.githubusercontent.com/chibaoleduoxuexi-max/shufang-releases/main/shufang-2.2.apk",
+  "sha256": "dbf2ebc95d55018fb10f560f851c21857ad8deb55927bca67b7502733fb1246e",
+  "notes": "· 仿真卷曲起手更跟手：停留时预先截好当前页，按下拖动不用再等截图\n· 导入 EPUB 更安全：异常压缩包（解压炸弹、越界路径、大小造假等）直接拒绝，不留残缺记录\n· 默认翻页仍是经典折页，书架、批注、隐私书架不变"
 }
